@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Câu 2 - DOM</title>
+</head>
+<body>
+<h3>Lấy giá trị Họ và Tên (DOM)</h3>
+<form id="form1" onsubmit="getFormvalue(); return false;">
+    First name: <input type="text" name="fname" value="David"><br>
+    Last name: <input type="text" name="lname" value="Beckham"><br>
+    <input type="submit" value="Submit">
+</form>
+<p id="result"></p>
+
+<script>
+function getFormvalue() {
+    let first = document.forms["form1"]["fname"].value;
+    let last = document.forms["form1"]["lname"].value;
+    document.getElementById("result").innerHTML = "Full name: " + first + " " + last;
+}
+</script>
+</body>
+</html>

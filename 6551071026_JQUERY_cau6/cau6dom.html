@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Count and display items - DOM</title>
+<style>
+body {margin: 30px;}
+</style>
+</head>
+<body>
+<form>
+  Select your favorite Color:
+  <select id="mySelect">
+    <option>Red</option>
+    <option>Green</option>
+    <option>Blue</option>
+    <option>White</option>
+  </select>
+  <input type="button" onclick="getOptions()" value="Count and Output all items">
+</form>
+
+<script>
+function getOptions() {
+    let select = document.getElementById("mySelect");
+    let options = select.getElementsByTagName("option");
+    let count = options.length;
+    let result = "Dropdown có " + count + " mục:\n";
+    for (let i = 0; i < count; i++) {
+        result += (i + 1) + ". " + options[i].text + "\n";
+    }
+    alert(result);
+}
+</script>
+</body>
+</html>

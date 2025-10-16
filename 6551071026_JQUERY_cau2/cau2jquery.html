@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Câu 2 - jQuery</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<h3>Lấy giá trị Họ và Tên (jQuery)</h3>
+<form id="form1">
+    First name: <input type="text" name="fname" value="David"><br>
+    Last name: <input type="text" name="lname" value="Beckham"><br>
+    <input type="submit" value="Submit">
+</form>
+<p id="result"></p>
+
+<script>
+$(document).ready(function () {
+    $("#form1").submit(function (e) {
+        e.preventDefault();
+        let first = $("input[name='fname']").val();
+        let last = $("input[name='lname']").val();
+        $("#result").text("Full name: " + first + " " + last);
+    });
+});
+</script>
+</body>
+</html>
